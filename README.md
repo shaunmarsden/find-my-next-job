@@ -1,8 +1,12 @@
 # Find My Next Job
 
-A free AI skill that sorts job adverts against your experience and your limits, and tells you which are worth applying for, which need a question answered first, and which to skip.
+An MIT-licensed AI skill that sorts job adverts against your experience and your limits, and tells you which are worth applying for, which need a question answered first, and which to skip.
 
 You tell it what you have done and what you need: hours, where you can work, the least you can be paid. It reads the adverts, checks each essential requirement against your experience, and gives you a short list with links and reasons. It never applies for jobs or contacts employers for you, and it does not promise you a job or an interview.
+
+[Download the skill ZIP](find-my-next-job.zip) · [Installation and worked example](INSTALL.md)
+
+A file-enabled agent can return a downloadable vacancy tracker. Ask it to revisit a role or compare your CV with the essential requirements.
 
 ## Use it
 
@@ -23,9 +27,9 @@ If you use an AI tool that loads skills from a folder, such as Claude Code or Co
 ## What you get back
 
 - A line saying what it checked, and whether it could open the employers' own pages.
-- **Suitable leads:** jobs that meet everything you said you need, with the link, why they may suit you and anything to check before applying.
-- **Conditional:** jobs that look promising but have one essential thing still to confirm, with the exact question to ask.
-- **Unverified:** adverts it could not read in full, and what to find out.
+- **WORTH APPLYING** jobs that meet everything you said you need, with the link, why they may suit you and anything to check before applying.
+- **CHECK FIRST** jobs that look promising but have an essential detail still to confirm, with the exact question to ask.
+- **UNVERIFIED** adverts it could not read in full, and what to find out.
 - One next step.
 
 Jobs that fail one of your limits are kept off the list, usually with a short reason. Ask "show me the detailed checks" to see how it judged each requirement.
@@ -45,7 +49,7 @@ I pasted the skill into a chat with two made-up jobseekers and eleven made-up ad
 
 The skill sometimes made the same slip, less often, so version 2.2.0 tells it to ask whether a limit is firm instead of suggesting you relax it. It also stops it mentioning an "automated check" that can't run in a chat. In a second test with the same jobseekers, 2.2.0 sorted 48 of 48 adverts correctly against 45 of 48 for 2.1.0, and never suggested relaxing a limit. See [evidence/combined-test](evidence/combined-test/results.md).
 
-It is a small test that I designed and scored. It does not show that the skill helps anyone find a job faster or get more interviews, and I make no such claim. Live web search, reading a CV and longer conversations are not tested.
+It is a small test that I designed and scored. It does not show that the skill helps anyone find a job faster or get more interviews, and I make no such claim. Those tests covered pasted adverts only.
 
 ## For developers
 
